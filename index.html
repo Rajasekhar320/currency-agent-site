@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Google</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: flex-end;
+      padding: 15px 20px;
+      font-size: 14px;
+    }
+
+    .header a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: #5f6368;
+    }
+
+    .header a:hover {
+      text-decoration: underline;
+    }
+
+    /* Center Section */
+    .center {
+      margin-top: 100px;
+    }
+
+    .logo {
+      font-size: 80px;
+      font-weight: normal;
+    }
+
+    /* Search Box */
+    .search-box {
+      margin-top: 20px;
+    }
+
+    .search-box input {
+      width: 50%;
+      max-width: 600px;
+      padding: 14px 20px;
+      border-radius: 30px;
+      border: 1px solid #dfe1e5;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .search-box input:hover {
+      box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    }
+
+    /* Buttons */
+    .buttons {
+      margin-top: 25px;
+    }
+
+    .buttons button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      background-color: #f8f9fa;
+      border-radius: 5px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .buttons button:hover {
+      border: 1px solid #dadce0;
+    }
+
+    /* Footer */
+    .footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background-color: #f2f2f2;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: #5f6368;
+    }
+
+    .footer a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: #5f6368;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <a href="#">Gmail</a>
+    <a href="#">Images</a>
+  </div>
+
+  <!-- Center Content -->
+  <div class="center">
+
+    <!-- Logo -->
+    <div class="logo">
+      <span style="color:#4285F4">G</span>
+      <span style="color:#EA4335">o</span>
+      <span style="color:#FBBC05">o</span>
+      <span style="color:#4285F4">g</span>
+      <span style="color:#34A853">l</span>
+      <span style="color:#EA4335">e</span>
+    </div>
+
+    <!-- Search Box -->
+    <div class="search-box">
+      <input type="text" placeholder="Search Google or type a URL">
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <button onclick="search()">Google Search</button>
+      <button>I'm Feeling Lucky</button>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div>
+      <a href="#">About</a>
+      <a href="#">Advertising</a>
+      <a href="#">Business</a>
+    </div>
+    <div>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    function search() {
+      let query = document.querySelector("input").value;
+
+      if(query.trim() !== "") {
+        window.open("https://www.google.com/search?q=" + query, "_blank");
+      } else {
+        alert("Please enter something to search!");
+      }
+    }
+  </script>
+
+</body>
+</html>
